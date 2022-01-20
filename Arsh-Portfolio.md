@@ -10,5 +10,4 @@ Table:
 --- | --- | --- | ---| ---
 
 Image: 
-
-![image](https://github.com/arshdeepkaurrangi/Documentation/blob/main/golden-retriever-royalty-free-image-506756303-1560962726.jpg)
+![This is a Golden Retriever](https://github.com/arshdeepkaurrangi/Documentation/blob/main/golden-retriever-royalty-free-image-506756303-1560962726.jpg)
