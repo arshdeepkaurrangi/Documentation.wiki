@@ -1,4 +1,4 @@
-![Dog](https://github.com/arshdeepkaurrangi/Documentation/blob/main/golden-retriever-royalty-free-image-506756303-1560962726.jpg)# This is my Portfolio
+# This is my Portfolio
 ## My work
 
 Table: 
@@ -10,4 +10,4 @@ Table:
 --- | --- | --- | ---| ---
 
 Image: 
-![This is a Golden Retriever](https://github.com/arshdeepkaurrangi/Documentation/blob/main/golden-retriever-royalty-free-image-506756303-1560962726.jpg)
+![Golden Retriever](https://github.com/arshdeepkaurrangi/Documentation/blob/main/golden-retriever-royalty-free-image-506756303-1560962726.jpg)
